@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 475;
+  font-style: normal;
+}
+ 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Unbounded";
+}
+ 
+ 
+.item-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px;
+    background-color: rgb(0, 0, 0);
+    gap: 4px;
+    color: red;
+    border: 2.5px solid red;
+    border-radius: 15px;
+}
+ 
+.item-card img {
+    width: 60%;
+    border: none;
+    border-radius: 20px;
+    display: block;
+}
+ 
+.card-btn {
+    color: red;
+    background-color: black;
+}
+ 
+.mainimage {
+    
+    width: 45%;
+   float:left;
+    background-size: cover;
+    clear: both;
+}
+ 
+body{
+    background-color: black;
+}
+ 
+.mainimage2{
+    margin: auto;
+    width: 45%;
+    float:left;
+    background-size: cover;
+    background-color: black;
+    clear: both;
+}
+ 
+.mainimage img,
+.mainimage2 img {
+    width: 60%;
+    border: 2px solid red;
+    border-radius: 20px;
+    display: block;
+}
+.mainimage3 {
+    width: 85vw;
+    float:left;
+    margin: auto;
+    height:auto;
+    clear: both;
+}
+
+.mainimage1a {
+   
+    width: 45%;
+   float:left;
+    background-color: firebrick ;
+  
+}
+section {width:80vw;
+    margin:auto;
+}
